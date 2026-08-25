@@ -8,7 +8,7 @@ from catboost import CatBoostRegressor
 from sklearn.metrics import root_mean_squared_error, mean_absolute_error, r2_score
 
 # Path definitions
-BASE_DIR = Path("/home/mariocko/Escritorio/MachineLearning_Assignment/Machine_Learing_Assignment")
+BASE_DIR = Path(__file__).resolve().parent
 TRAIN_PATH = BASE_DIR / "train-test.csv"
 VAL_PATH = BASE_DIR / "validation.csv"
 DECEMBER_INPUT_PATH = BASE_DIR / "december-chart-inputs.csv"
